@@ -1,0 +1,35 @@
+{
+  "name": "local-kafka-demo",
+  "version": "1.0.0",
+  "description": "Local Kafka demo with CoffeeShop orders system",
+  "private": true,
+  "scripts": {
+    "install:all": "pnpm install",
+    "dev": "pnpm --parallel --recursive run dev",
+    "build": "pnpm --recursive run build",
+    "test": "pnpm --recursive run test",
+    "test:integration": "vitest tests/integration/",
+    "test:integration:run": "node tests/run-integration.js",
+    "test:unit": "pnpm --recursive run test",
+    "test:all": "pnpm test:unit && pnpm test:integration"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "testcontainers": "^10.0.0",
+    "vitest": "^1.0.0",
+    "@vitest/coverage-v8": "^1.0.0"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.0",
+    "better-sqlite3": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}

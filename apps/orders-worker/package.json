@@ -1,0 +1,25 @@
+{
+  "name": "orders-worker",
+  "version": "1.0.0",
+  "description": "CoffeeShop orders worker - Kafka consumer",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "build": "echo 'No build step required'",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.0",
+    "better-sqlite3": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "vitest": "^1.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-standard": "^17.0.0"
+  }
+}
